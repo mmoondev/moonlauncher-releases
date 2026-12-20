@@ -2,8 +2,22 @@
   "android": {
     "versionCode": 8,
     "versionName": "3.4",
-    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/Moonchare-3.4.apk",
+    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-armv7a-3.4.apk",
     "sha256": "1caeea445842cc8f4230a1d511b191ab711642825093b6d049e493951a9ac545",
+    "notes": ""
+  },
+  "android": {
+    "versionCode": 8,
+    "versionName": "3.4",
+    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-armv8a-3.4.apk",
+    "sha256": "1c26904c917903c5bf38ec0e8e8dfa04d145ba2bf51680750f0d8472ea519196",
+    "notes": ""
+  },
+  "android": {
+    "versionCode": 8,
+    "versionName": "3.4",
+    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-universal-3.4.apk",
+    "sha256": "59ffccadd6e43ca6152e67929331445cea592545ca939dc29e22c4ec9fa49e49",
     "notes": ""
   }
 }
