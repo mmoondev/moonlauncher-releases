@@ -1,9 +1,9 @@
 {
   "android": {
     "versionCode": 8,
-    "versionName": "4.1",
-    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/4.1/Moonchare-4.1.apk",
-    "sha256": "f0dd499b012ba6dae0f852332d8ff817ac453e0230fd8b83048add099d613136",
+    "versionName": "3.4",
+    "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/Moonchare-3.4.apk",
+    "sha256": "1caeea445842cc8f4230a1d511b191ab711642825093b6d049e493951a9ac545",
     "notes": ""
   }
 }
