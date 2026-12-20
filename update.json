@@ -3,21 +3,21 @@
     "versionCode": 8,
     "versionName": "3.4",
     "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-armv7a-3.4.apk",
-    "sha256": "f9ad3575fbce173ceac8c8059e218e594f7645fc78cba7e6a21aa9defa859a0f",
+    "sha256": "319d02737146c30e6d052a2486d5ef053f9949eed891368443feef95a9376ad7",
     "notes": ""
   },
   "android": {
     "versionCode": 8,
     "versionName": "3.4",
     "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-armv8a-3.4.apk",
-    "sha256": "a8e7f11f92c9c4ed397a46dbc8553ff5ea03f345781134cc40e46fcf5da2486d",
+    "sha256": "76ccb5095ab9c19ecaddcbaa07849748846e2b5f94f41a7db1dcf4155b0a8daf",
     "notes": ""
   },
   "android": {
     "versionCode": 8,
     "versionName": "3.4",
     "url": "https://github.com/mmoondev/moonlauncher-releases/releases/download/3.4/MoonLauncher-universal-3.4.apk",
-    "sha256": "86fc2f9967e9dd460adc488fa41df4934a6848de6609bdfad4de9b5dfcf210cf",
+    "sha256": "1aa852a5301ec35b39b7f9d7d3da2da3ebd7aa8ccf2a3552525aa33a820a3926",
     "notes": ""
   }
 }
